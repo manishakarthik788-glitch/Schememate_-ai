@@ -1,0 +1,590 @@
+[
+  {
+    "id": "pm-kisan",
+    "name": "PM-KISAN Samman Nidhi",
+    "category": "Agriculture",
+    "level": "Central",
+    "summary": "Income support for eligible landholding farmer families, subject to scheme rules and exclusions.",
+    "benefit": "₹6,000 per year in three instalments",
+    "who": "Eligible landholding farmer families; exclusions apply to certain higher-income and institutional categories.",
+    "docs": [
+      "Aadhaar",
+      "Land ownership / land record",
+      "Bank account details"
+    ],
+    "url": "https://pmkisan.gov.in/"
+  },
+  {
+    "id": "pmfby",
+    "name": "Pradhan Mantri Fasal Bima Yojana",
+    "category": "Agriculture",
+    "level": "Central",
+    "summary": "Crop insurance support for notified crops and areas against specified risks.",
+    "benefit": "Insurance cover as per notified crop and season",
+    "who": "Farmers growing notified crops in notified areas, subject to enrolment and deadlines.",
+    "docs": [
+      "Aadhaar",
+      "Land / cultivation records",
+      "Bank details",
+      "Sowing declaration"
+    ],
+    "url": "https://pmfby.gov.in/"
+  },
+  {
+    "id": "kcc",
+    "name": "Kisan Credit Card",
+    "category": "Agriculture",
+    "level": "Central",
+    "summary": "Credit facility for eligible farmers' cultivation and allied needs.",
+    "benefit": "Credit limit and interest support as per bank and scheme rules",
+    "who": "Eligible farmers, tenant farmers and eligible SHGs/JLGs as per lender rules.",
+    "docs": [
+      "Identity and address proof",
+      "Land / cultivation proof",
+      "Bank application"
+    ],
+    "url": "https://www.myscheme.gov.in/"
+  },
+  {
+    "id": "pmayg",
+    "name": "Pradhan Mantri Awaas Yojana – Gramin",
+    "category": "Housing",
+    "level": "Central",
+    "summary": "Rural housing assistance for eligible households identified under programme criteria.",
+    "benefit": "Financial assistance varies by region and current guidelines",
+    "who": "Eligible rural houseless households and households living in inadequate houses, as per verified list and rules.",
+    "docs": [
+      "Aadhaar",
+      "Household details",
+      "Land / site details if required",
+      "Bank details"
+    ],
+    "url": "https://pmayg.nic.in/"
+  },
+  {
+    "id": "pmayu",
+    "name": "Pradhan Mantri Awas Yojana – Urban 2.0",
+    "category": "Housing",
+    "level": "Central",
+    "summary": "Urban housing assistance under the current PMAY-U programme verticals and eligibility rules.",
+    "benefit": "Assistance depends on vertical, income and approved project",
+    "who": "Eligible urban households meeting current income, ownership and other conditions.",
+    "docs": [
+      "Aadhaar",
+      "Income proof",
+      "Address proof",
+      "Bank details",
+      "Property / application documents"
+    ],
+    "url": "https://pmay-urban.gov.in/"
+  },
+  {
+    "id": "ujjwala",
+    "name": "Pradhan Mantri Ujjwala Yojana",
+    "category": "Women & Family",
+    "level": "Central",
+    "summary": "Deposit-free LPG connection support for eligible adult women from qualifying households.",
+    "benefit": "LPG connection support and applicable benefits under current rules",
+    "who": "Adult women from eligible poor households without an existing LPG connection in the household.",
+    "docs": [
+      "Aadhaar",
+      "Ration card / family composition proof",
+      "Bank account",
+      "Address proof"
+    ],
+    "url": "https://www.pmuy.gov.in/"
+  },
+  {
+    "id": "ayushman",
+    "name": "Ayushman Bharat PM-JAY",
+    "category": "Health",
+    "level": "Central",
+    "summary": "Cashless hospitalisation cover for eligible families at empanelled hospitals.",
+    "benefit": "Up to ₹5 lakh per eligible family per year, subject to scheme rules",
+    "who": "Families identified as eligible under PM-JAY and applicable state expansions.",
+    "docs": [
+      "Aadhaar or accepted ID",
+      "Ration card / family ID if requested"
+    ],
+    "url": "https://pmjay.gov.in/"
+  },
+  {
+    "id": "pmvishwakarma",
+    "name": "PM Vishwakarma",
+    "category": "Employment & Skills",
+    "level": "Central",
+    "summary": "Support for eligible traditional artisans and craftspeople through recognition, training, toolkit and credit support.",
+    "benefit": "Training stipend, toolkit incentive and collateral-free credit as per guidelines",
+    "who": "Eligible traditional artisans/craftspeople in notified trades, subject to conditions.",
+    "docs": [
+      "Aadhaar",
+      "Mobile number",
+      "Bank details",
+      "Occupation / trade details"
+    ],
+    "url": "https://pmvishwakarma.gov.in/"
+  },
+  {
+    "id": "pm-svanidhi",
+    "name": "PM Street Vendor's AtmaNirbhar Nidhi",
+    "category": "Business",
+    "level": "Central",
+    "summary": "Working-capital loan support for eligible street vendors with incentives under scheme rules.",
+    "benefit": "Loan tranches and incentives as per current guidelines",
+    "who": "Eligible street vendors with required survey certificate / letter of recommendation or other accepted proof.",
+    "docs": [
+      "Aadhaar",
+      "Street vendor certificate / LoR",
+      "Bank details",
+      "Mobile number"
+    ],
+    "url": "https://pmsvanidhi.mohua.gov.in/"
+  },
+  {
+    "id": "mudra",
+    "name": "Pradhan Mantri MUDRA Yojana",
+    "category": "Business",
+    "level": "Central",
+    "summary": "Loans through lending institutions for eligible micro and small non-farm businesses.",
+    "benefit": "Loan amount and terms depend on lender and category",
+    "who": "Eligible micro-enterprises and entrepreneurs; lender credit assessment applies.",
+    "docs": [
+      "Identity proof",
+      "Address proof",
+      "Business details",
+      "Bank statements / project details if required"
+    ],
+    "url": "https://www.mudra.org.in/"
+  },
+  {
+    "id": "standup",
+    "name": "Stand-Up India",
+    "category": "Business",
+    "level": "Central",
+    "summary": "Bank loans for eligible greenfield enterprises promoted by women or SC/ST entrepreneurs.",
+    "benefit": "Bank loan generally from ₹10 lakh to ₹1 crore, subject to current scheme rules",
+    "who": "Eligible women and SC/ST entrepreneurs setting up a greenfield enterprise.",
+    "docs": [
+      "Identity proof",
+      "Caste certificate if applicable",
+      "Business plan",
+      "Address proof",
+      "Bank documents"
+    ],
+    "url": "https://www.standupmitra.in/"
+  },
+  {
+    "id": "nsp",
+    "name": "National Scholarship Portal Schemes",
+    "category": "Education",
+    "level": "Central",
+    "summary": "Central scholarship applications for eligible students across multiple ministries and schemes.",
+    "benefit": "Varies by scholarship and student category",
+    "who": "Students meeting the specific scholarship's income, course, institution and category conditions.",
+    "docs": [
+      "Aadhaar / accepted ID",
+      "Income certificate",
+      "Previous marksheet",
+      "Bank account",
+      "Institution details"
+    ],
+    "url": "https://scholarships.gov.in/"
+  },
+  {
+    "id": "pm-yasasvi",
+    "name": "PM YASASVI Scholarship",
+    "category": "Education",
+    "level": "Central",
+    "summary": "Scholarship support for eligible students in notified OBC, EBC and DNT categories, subject to current implementation.",
+    "benefit": "Varies by class and current guidelines",
+    "who": "Eligible students in notified categories meeting income and academic conditions.",
+    "docs": [
+      "Community certificate",
+      "Income certificate",
+      "Marksheets",
+      "Aadhaar",
+      "Bank details"
+    ],
+    "url": "https://socialjustice.gov.in/"
+  },
+  {
+    "id": "sukanya",
+    "name": "Sukanya Samriddhi Account",
+    "category": "Women & Family",
+    "level": "Central",
+    "summary": "Government-backed small savings account for a girl child, subject to account rules.",
+    "benefit": "Interest as notified by Government; rate may change",
+    "who": "Guardian may open for an eligible girl child below the prescribed age limit.",
+    "docs": [
+      "Girl child's birth certificate",
+      "Guardian identity proof",
+      "Address proof",
+      "Initial deposit"
+    ],
+    "url": "https://www.indiapost.gov.in/"
+  },
+  {
+    "id": "atal-pension",
+    "name": "Atal Pension Yojana",
+    "category": "Senior Citizens",
+    "level": "Central",
+    "summary": "Pension scheme for eligible subscribers with contribution-based guaranteed pension slabs.",
+    "benefit": "Monthly pension slab selected at enrolment, subject to rules",
+    "who": "Eligible Indian citizens within the permitted joining age; tax-payer restrictions apply under current rules.",
+    "docs": [
+      "Aadhaar",
+      "Savings bank account",
+      "Mobile number"
+    ],
+    "url": "https://www.npscra.nsdl.co.in/"
+  },
+  {
+    "id": "pmjjby",
+    "name": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+    "category": "Insurance",
+    "level": "Central",
+    "summary": "One-year renewable life insurance cover through participating banks and insurers.",
+    "benefit": "₹2 lakh life cover, subject to policy terms",
+    "who": "Eligible bank account holders in the permitted joining age range.",
+    "docs": [
+      "Savings bank account",
+      "Aadhaar",
+      "Consent / auto-debit authorisation"
+    ],
+    "url": "https://jansuraksha.gov.in/"
+  },
+  {
+    "id": "pmsby",
+    "name": "Pradhan Mantri Suraksha Bima Yojana",
+    "category": "Insurance",
+    "level": "Central",
+    "summary": "One-year renewable accident insurance cover through participating banks and insurers.",
+    "benefit": "Accident cover up to ₹2 lakh depending on event, subject to policy terms",
+    "who": "Eligible bank account holders in the permitted age range.",
+    "docs": [
+      "Savings bank account",
+      "Aadhaar",
+      "Consent / auto-debit authorisation"
+    ],
+    "url": "https://jansuraksha.gov.in/"
+  },
+  {
+    "id": "pm-sym",
+    "name": "Pradhan Mantri Shram Yogi Maandhan",
+    "category": "Employment & Skills",
+    "level": "Central",
+    "summary": "Contributory pension scheme for eligible unorganised workers.",
+    "benefit": "Assured monthly pension after age 60, subject to contributions and rules",
+    "who": "Eligible unorganised workers in the prescribed entry age and income range; exclusions apply.",
+    "docs": [
+      "Aadhaar",
+      "Savings bank account",
+      "Mobile number",
+      "Occupation details"
+    ],
+    "url": "https://maandhan.in/"
+  },
+  {
+    "id": "epf",
+    "name": "Employees' Provident Fund",
+    "category": "Employment & Skills",
+    "level": "Central",
+    "summary": "Retirement savings and related benefits for eligible employees in covered establishments.",
+    "benefit": "Employee/employer contributions and applicable interest",
+    "who": "Employees of establishments covered under EPF law and scheme rules.",
+    "docs": [
+      "UAN",
+      "Aadhaar",
+      "Bank details",
+      "Employment details"
+    ],
+    "url": "https://www.epfindia.gov.in/"
+  },
+  {
+    "id": "pmfme",
+    "name": "PM Formalisation of Micro Food Processing Enterprises",
+    "category": "Business",
+    "level": "Central",
+    "summary": "Credit-linked subsidy and capacity support for eligible micro food-processing enterprises.",
+    "benefit": "Credit-linked subsidy subject to scheme ceiling and eligibility",
+    "who": "Eligible individual micro food-processing units and groups under current guidelines.",
+    "docs": [
+      "Aadhaar",
+      "Business registration / details",
+      "Project report",
+      "Bank documents"
+    ],
+    "url": "https://pmfme.mofpi.gov.in/"
+  },
+  {
+    "id": "tn-pudhumai-penn",
+    "name": "Pudhumai Penn Scheme",
+    "category": "Education",
+    "level": "Tamil Nadu",
+    "summary": "Monthly financial assistance for eligible girl students pursuing higher education after qualifying government-school education.",
+    "benefit": "₹1,000 per month, subject to current eligibility and rules",
+    "who": "Eligible girl students meeting the government-school study and higher-education conditions.",
+    "docs": [
+      "Aadhaar",
+      "School study details",
+      "College admission proof",
+      "Bank account"
+    ],
+    "url": "https://www.tn.gov.in/"
+  },
+  {
+    "id": "tn-tamil-puthalvan",
+    "name": "Tamil Pudhalvan Scheme",
+    "category": "Education",
+    "level": "Tamil Nadu",
+    "summary": "Monthly assistance for eligible boys from government schools pursuing higher education.",
+    "benefit": "₹1,000 per month, subject to current eligibility and rules",
+    "who": "Eligible male students meeting school study and higher-education conditions.",
+    "docs": [
+      "Aadhaar",
+      "School study details",
+      "College admission proof",
+      "Bank account"
+    ],
+    "url": "https://www.tn.gov.in/"
+  },
+  {
+    "id": "tn-magalanir",
+    "name": "Kalaignar Magalir Urimai Thogai",
+    "category": "Women & Family",
+    "level": "Tamil Nadu",
+    "summary": "Monthly entitlement support for eligible women heads of households under state criteria.",
+    "benefit": "₹1,000 per month for eligible beneficiaries under current rules",
+    "who": "Eligible women heads of households meeting income, asset and exclusion criteria.",
+    "docs": [
+      "Aadhaar",
+      "Ration card",
+      "Bank account",
+      "Mobile number"
+    ],
+    "url": "https://www.tn.gov.in/"
+  },
+  {
+    "id": "tn-vidiyal",
+    "name": "Vidiyal Payanam",
+    "category": "Women & Family",
+    "level": "Tamil Nadu",
+    "summary": "Free travel for eligible women on notified ordinary-fare town buses in Tamil Nadu.",
+    "benefit": "Eligible trips on notified services",
+    "who": "Women passengers on eligible notified ordinary-fare town bus services.",
+    "docs": [
+      "No separate application generally; check current transport rules"
+    ],
+    "url": "https://www.tn.gov.in/"
+  },
+  {
+    "id": "tn-chief-minister-health",
+    "name": "Chief Minister's Comprehensive Health Insurance Scheme",
+    "category": "Health",
+    "level": "Tamil Nadu",
+    "summary": "State health insurance support for eligible families at empanelled hospitals.",
+    "benefit": "Coverage subject to current scheme package and eligibility",
+    "who": "Eligible Tamil Nadu resident families meeting income and other current criteria.",
+    "docs": [
+      "Family card / ration card",
+      "Aadhaar or accepted ID",
+      "Income certificate if required"
+    ],
+    "url": "https://www.cmchistn.com/"
+  },
+  {
+    "id": "tn-first-grad",
+    "name": "Tamil Nadu First Graduate Tuition Fee Concession",
+    "category": "Education",
+    "level": "Tamil Nadu",
+    "summary": "Tuition fee concession for eligible first-generation graduate students in approved institutions/courses.",
+    "benefit": "Tuition fee concession as per government rules",
+    "who": "Eligible first-generation graduate students meeting family and course conditions.",
+    "docs": [
+      "First graduate certificate",
+      "Family details",
+      "Admission proof",
+      "Community / income documents if required"
+    ],
+    "url": "https://www.tn.gov.in/"
+  },
+  {
+    "id": "tn-free-laptop",
+    "name": "Tamil Nadu Student Laptop Programme",
+    "category": "Education",
+    "level": "Tamil Nadu",
+    "summary": "Student device distribution when announced and implemented for eligible groups by the state.",
+    "benefit": "Device support subject to current government announcement",
+    "who": "Only students in officially notified beneficiary groups; availability and rules can change.",
+    "docs": [
+      "Student ID",
+      "Institution details",
+      "Eligibility proof as notified"
+    ],
+    "url": "https://www.tn.gov.in/"
+  },
+  {
+    "id": "tn-amma-two-wheeler",
+    "name": "Tamil Nadu Working Women Two-Wheeler Scheme",
+    "category": "Women & Family",
+    "level": "Tamil Nadu",
+    "summary": "Historical state programme; check current status before relying on availability or applying.",
+    "benefit": "Do not assume currently open; verify official notification",
+    "who": "Eligibility and application status must be confirmed from current state notification.",
+    "docs": [
+      "Check current official notification"
+    ],
+    "url": "https://www.tn.gov.in/"
+  },
+  {
+    "id": "tn-tnesevai",
+    "name": "Tamil Nadu e-Sevai Services",
+    "category": "Public Services",
+    "level": "Tamil Nadu",
+    "summary": "Online access to certificates and selected citizen services through official service channels.",
+    "benefit": "Service-specific; not a cash-benefit scheme",
+    "who": "Tamil Nadu residents applying for available notified services.",
+    "docs": [
+      "Aadhaar / accepted ID",
+      "Address proof",
+      "Service-specific documents"
+    ],
+    "url": "https://www.tnesevai.tn.gov.in/"
+  },
+  {
+    "id": "tn-nannilam",
+    "name": "Nannilam Women Land Ownership Scheme",
+    "category": "Agriculture",
+    "level": "Tamil Nadu",
+    "summary": "State support intended to facilitate land ownership for eligible women from notified communities; verify current implementation.",
+    "benefit": "Assistance subject to current government guidelines",
+    "who": "Eligible women meeting notified community, income and land-purchase conditions.",
+    "docs": [
+      "Community certificate",
+      "Income certificate",
+      "Aadhaar",
+      "Land documents"
+    ],
+    "url": "https://www.tn.gov.in/"
+  },
+  {
+    "id": "tn-uzhavar",
+    "name": "Uzhavar Sandhai",
+    "category": "Agriculture",
+    "level": "Tamil Nadu",
+    "summary": "Direct farmer-to-consumer market access initiative; availability depends on local market operations.",
+    "benefit": "Market access and reduced intermediary dependence",
+    "who": "Farmers and consumers using operational Uzhavar Sandhai locations.",
+    "docs": [
+      "Farmer identity / produce details as locally required"
+    ],
+    "url": "https://www.tn.gov.in/"
+  },
+  {
+    "id": "tn-nalavariyam",
+    "name": "Tamil Nadu Unorganised Workers Welfare Boards",
+    "category": "Employment & Skills",
+    "level": "Tamil Nadu",
+    "summary": "Welfare-board registration and eligible benefits for workers in notified unorganised occupations.",
+    "benefit": "Benefit varies by board and event (education, marriage, maternity, accident, pension etc.)",
+    "who": "Workers meeting the relevant board's occupation and registration criteria.",
+    "docs": [
+      "Aadhaar",
+      "Occupation proof",
+      "Address proof",
+      "Bank details",
+      "Family details"
+    ],
+    "url": "https://labour.tn.gov.in/"
+  },
+  {
+    "id": "tn-social-security",
+    "name": "Tamil Nadu Social Security Pension Schemes",
+    "category": "Senior Citizens",
+    "level": "Tamil Nadu",
+    "summary": "State social security pensions for eligible elderly, widows, persons with disabilities and other notified groups.",
+    "benefit": "Monthly pension as notified and subject to eligibility",
+    "who": "Applicants meeting the specific pension category, income and other conditions.",
+    "docs": [
+      "Aadhaar",
+      "Age / disability / widowhood proof as applicable",
+      "Income details",
+      "Bank or post office account"
+    ],
+    "url": "https://www.tn.gov.in/"
+  },
+  {
+    "id": "nrega",
+    "name": "Mahatma Gandhi National Rural Employment Guarantee Scheme",
+    "category": "Employment & Skills",
+    "level": "Central",
+    "summary": "Demand-driven wage employment guarantee for eligible rural households.",
+    "benefit": "Up to 100 days of wage employment per rural household per financial year, subject to law and implementation",
+    "who": "Adult members of rural households willing to do unskilled manual work.",
+    "docs": [
+      "Job card",
+      "Household details",
+      "Bank account"
+    ],
+    "url": "https://nrega.nic.in/"
+  },
+  {
+    "id": "poshan",
+    "name": "Saksham Anganwadi and POSHAN 2.0",
+    "category": "Women & Family",
+    "level": "Central",
+    "summary": "Nutrition and early-childhood services through Anganwadi centres for eligible groups.",
+    "benefit": "Nutrition, health and early-childhood services as applicable",
+    "who": "Children, pregnant women and lactating mothers covered by programme guidelines.",
+    "docs": [
+      "Mother/child details",
+      "Local Anganwadi registration information"
+    ],
+    "url": "https://wcd.gov.in/"
+  },
+  {
+    "id": "pm-poshan",
+    "name": "PM POSHAN (School Meals)",
+    "category": "Education",
+    "level": "Central",
+    "summary": "Hot cooked meals for eligible children in covered government and government-aided schools.",
+    "benefit": "School meal service on school days as per norms",
+    "who": "Children enrolled in eligible schools/classes under programme rules.",
+    "docs": [
+      "School enrolment details"
+    ],
+    "url": "https://pmposhan.education.gov.in/"
+  },
+  {
+    "id": "pm-surya",
+    "name": "PM Surya Ghar: Muft Bijli Yojana",
+    "category": "Housing",
+    "level": "Central",
+    "summary": "Rooftop solar subsidy support for eligible residential electricity consumers.",
+    "benefit": "Central financial assistance based on installed capacity and current guidelines",
+    "who": "Residential consumers with eligible grid-connected electricity connection and rooftop feasibility.",
+    "docs": [
+      "Electricity consumer number",
+      "Aadhaar / identity details",
+      "Bank details",
+      "Property / rooftop details"
+    ],
+    "url": "https://pmsuryaghar.gov.in/"
+  },
+  {
+    "id": "pmfellowship",
+    "name": "National Apprenticeship Promotion Scheme",
+    "category": "Employment & Skills",
+    "level": "Central",
+    "summary": "Apprenticeship ecosystem support and stipend sharing under current guidelines.",
+    "benefit": "Stipend support according to apprenticeship contract and rules",
+    "who": "Apprentices and establishments meeting current apprenticeship rules.",
+    "docs": [
+      "Aadhaar",
+      "Education details",
+      "Bank details",
+      "Apprenticeship contract"
+    ],
+    "url": "https://www.apprenticeshipindia.gov.in/"
+  }
+]

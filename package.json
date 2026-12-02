@@ -1,0 +1,13 @@
+{
+  "name": "schememate-ai-public",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SchemeMate AI public government scheme discovery app",
+  "scripts": {
+    "dev": "netlify dev",
+    "build": "echo Static site ready"
+  },
+  "devDependencies": {
+    "netlify-cli": "^17.0.0"
+  }
+}
